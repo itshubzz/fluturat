@@ -30,23 +30,23 @@ function SponsorImage({ sponsor }: { sponsor: Sponsor }) {
   const [hasError, setHasError] = useState(false);
   const imagePath = sponsor.imagePath || `/sponsors/${sponsor.name.toLowerCase().replace(/\s+/g, '-')}.png`;
 
-  if (hasError) {
-    return (
+  return (
+    <div className="flex flex-col items-center justify-center gap-3 w-full">
+      {!hasError && (
+        <Image
+          src={imagePath}
+          alt={sponsor.name}
+          width={150}
+          height={100}
+          className="object-contain max-h-20 w-auto transition-all duration-300 group-hover:scale-105"
+          onError={() => setHasError(true)}
+          unoptimized={true}
+        />
+      )}
       <span className="text-sm font-semibold text-gray-700 text-center group-hover:text-purple-600 transition-colors">
         {sponsor.name}
       </span>
-    );
-  }
-
-  return (
-    <Image
-      src={imagePath}
-      alt={sponsor.name}
-      width={150}
-      height={100}
-      className="object-contain max-h-20 w-auto grayscale group-hover:grayscale-0 transition-all duration-300"
-      onError={() => setHasError(true)}
-    />
+    </div>
   );
 }
 
@@ -79,7 +79,7 @@ export default function Sponsors() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.05 }}
-              className="bg-white rounded-xl p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 flex items-center justify-center min-h-[120px] group relative"
+              className="bg-white rounded-xl p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col items-center justify-center min-h-[140px] group relative"
             >
               <SponsorImage sponsor={sponsor} />
             </motion.div>
