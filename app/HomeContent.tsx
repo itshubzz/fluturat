@@ -27,10 +27,10 @@ export default function HomeContent({ previewImages }: HomeContentProps) {
             transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto text-center"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6 bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent">
               {t.home.welcome}
             </h2>
-            <p className="text-lg md:text-xl text-gray-700 leading-relaxed mb-8">
+            <p className="text-lg md:text-xl text-gray-600 leading-relaxed mb-8">
               {t.home.welcomeDescription}
             </p>
           </motion.div>
@@ -82,7 +82,7 @@ export default function HomeContent({ previewImages }: HomeContentProps) {
                       <IconComponent className="w-8 h-8 text-white" />
                     </div>
                   </div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">{highlight.title}</h3>
+                  <h3 className="text-xl font-bold text-gray-800 mb-2">{highlight.title}</h3>
                   <p className="text-gray-600">{highlight.description}</p>
                 </motion.div>
               );
@@ -101,16 +101,16 @@ export default function HomeContent({ previewImages }: HomeContentProps) {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mx-auto"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 text-center">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6 text-center">
               {t.home.aboutFestival}
             </h2>
-            <p className="text-lg text-gray-700 leading-relaxed mb-8 text-center">
+            <p className="text-lg text-gray-600 leading-relaxed mb-8 text-center">
               {t.home.aboutFestivalDesc}
             </p>
             <div className="text-center">
               <Link
                 href="/about"
-                className="inline-block px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-semibold rounded-full hover:from-purple-700 hover:to-pink-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="inline-block px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-semibold rounded-full hover:from-purple-600 hover:to-pink-600 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 {t.common.readMore}
               </Link>
@@ -131,13 +131,13 @@ export default function HomeContent({ previewImages }: HomeContentProps) {
           >
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div>
-                <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
                   {t.home.mission}
                 </h2>
-                <p className="text-lg text-gray-700 leading-relaxed mb-4">
+                <p className="text-lg text-gray-600 leading-relaxed mb-4">
                   {t.home.missionDesc1}
                 </p>
-                <p className="text-lg text-gray-700 leading-relaxed">
+                <p className="text-lg text-gray-600 leading-relaxed">
                   {t.home.missionDesc2}
                 </p>
               </div>
@@ -147,8 +147,8 @@ export default function HomeContent({ previewImages }: HomeContentProps) {
                     <MusicIcon className="w-10 h-10 text-white" />
                   </div>
                 </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">{t.home.annualPerformance}</h3>
-                <p className="text-gray-700">{t.home.annualPerformanceDesc}</p>
+                <h3 className="text-2xl font-bold text-gray-800 mb-2">{t.home.annualPerformance}</h3>
+                <p className="text-gray-600">{t.home.annualPerformanceDesc}</p>
               </div>
             </div>
           </motion.div>
@@ -165,10 +165,10 @@ export default function HomeContent({ previewImages }: HomeContentProps) {
             transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto text-center"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
               {t.home.competition}
             </h2>
-            <p className="text-lg text-gray-700 leading-relaxed mb-8">
+            <p className="text-lg text-gray-600 leading-relaxed mb-8">
               {t.home.competitionDesc}
             </p>
             <div className="grid md:grid-cols-3 gap-6 mt-12">
@@ -192,7 +192,7 @@ export default function HomeContent({ previewImages }: HomeContentProps) {
                         <IconComponent className="w-7 h-7 text-white" />
                       </div>
                     </div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">{item.title}</h3>
+                    <h3 className="text-xl font-bold text-gray-800 mb-2">{item.title}</h3>
                     <p className="text-gray-600">{item.desc}</p>
                   </motion.div>
                 );
@@ -213,7 +213,7 @@ export default function HomeContent({ previewImages }: HomeContentProps) {
             className="max-w-4xl mx-auto"
           >
             <div className="text-center mb-12">
-              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
                 {t.home.culturalImpact}
               </h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
@@ -221,7 +221,7 @@ export default function HomeContent({ previewImages }: HomeContentProps) {
               </p>
             </div>
             <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-gradient-to-br from-purple-600 to-pink-600 rounded-2xl p-8 text-white">
+              <div className="bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl p-8 text-white">
                 <div className="flex justify-center mb-4">
                   <div className="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center">
                     <StarIcon className="w-8 h-8 text-white" />
@@ -232,7 +232,7 @@ export default function HomeContent({ previewImages }: HomeContentProps) {
                   {t.home.yearsTraditionDesc}
                 </p>
               </div>
-              <div className="bg-gradient-to-br from-blue-600 to-purple-600 rounded-2xl p-8 text-white">
+              <div className="bg-gradient-to-br from-blue-500 to-purple-500 rounded-2xl p-8 text-white">
                 <div className="flex justify-center mb-4">
                   <div className="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center">
                     <ChoirIcon className="w-8 h-8 text-white" />
@@ -258,7 +258,7 @@ export default function HomeContent({ previewImages }: HomeContentProps) {
             transition={{ duration: 0.6 }}
             className="text-center mb-12"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
               {t.home.galleryTitle}
             </h2>
             <p className="text-lg text-gray-600">

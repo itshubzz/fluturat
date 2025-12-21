@@ -15,7 +15,7 @@ export default function GalleryContent({ images }: GalleryContentProps) {
   return (
     <>
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-br from-purple-600 via-pink-600 to-blue-600 text-white">
+      <section className="py-20 bg-gradient-to-br from-purple-500 via-pink-500 to-blue-500 text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}

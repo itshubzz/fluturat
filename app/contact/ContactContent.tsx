@@ -12,7 +12,7 @@ export default function ContactContent() {
   return (
     <>
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-br from-purple-600 via-pink-600 to-blue-600 text-white">
+      <section className="py-20 bg-gradient-to-br from-purple-500 via-pink-500 to-blue-500 text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -45,12 +45,12 @@ export default function ContactContent() {
                     <PhoneIcon className="w-10 h-10 text-white" />
                   </div>
                 </div>
-                    <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                    <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
                       {t.contact.phoneNumber}
                     </h2>
                     <a
                       href={phoneLink}
-                      className="inline-block text-3xl md:text-4xl font-bold text-purple-600 hover:text-pink-600 transition-colors duration-300 mb-4 hover:scale-105 transform transition-transform"
+                      className="inline-block text-3xl md:text-4xl font-bold text-purple-500 hover:text-pink-500 transition-colors duration-300 mb-4 hover:scale-105 transform transition-transform"
                     >
                       {phoneNumber}
                     </a>
@@ -60,7 +60,7 @@ export default function ContactContent() {
               </div>
 
               <div className="border-t border-purple-200 pt-12 mt-12">
-                    <p className="text-lg text-gray-700 leading-relaxed">
+                    <p className="text-lg text-gray-600 leading-relaxed">
                       {t.contact.additionalInfo}
                     </p>
               </div>

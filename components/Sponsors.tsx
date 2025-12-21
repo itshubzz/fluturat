@@ -43,7 +43,7 @@ function SponsorImage({ sponsor }: { sponsor: Sponsor }) {
           unoptimized={true}
         />
       )}
-      <span className="text-sm font-semibold text-gray-700 text-center group-hover:text-purple-600 transition-colors">
+      <span className="text-sm font-semibold text-gray-600 text-center group-hover:text-purple-500 transition-colors">
         {sponsor.name}
       </span>
     </div>
@@ -63,7 +63,7 @@ export default function Sponsors() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
             {t.sponsors.title}
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">

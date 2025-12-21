@@ -56,7 +56,7 @@ export default function Header() {
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           isScrolled
-            ? 'bg-white/95 backdrop-blur-md shadow-lg shadow-purple-500/10'
+            ? 'bg-white/95 backdrop-blur-md shadow-lg shadow-purple-400/10'
             : 'bg-transparent'
         }`}
       >
@@ -98,21 +98,21 @@ export default function Header() {
                   animate={isOpen ? { rotate: 45, y: 8, width: '100%' } : { rotate: 0, y: 0, width: '100%' }}
                   transition={{ duration: 0.3, ease: 'easeInOut' }}
                   className={`absolute top-0 left-0 block h-0.5 rounded-full transition-all ${
-                    isHomePage ? (isScrolled ? 'bg-purple-600' : 'bg-white') : 'bg-purple-600'
+                    isHomePage ? (isScrolled ? 'bg-purple-500' : 'bg-white') : 'bg-purple-500'
                   }`}
                 />
                 <motion.span
                   animate={isOpen ? { opacity: 0, x: -10 } : { opacity: 1, x: 0 }}
                   transition={{ duration: 0.3, ease: 'easeInOut' }}
                   className={`absolute top-1/2 left-0 block w-full h-0.5 -translate-y-1/2 rounded-full transition-all ${
-                    isHomePage ? (isScrolled ? 'bg-purple-600' : 'bg-white') : 'bg-purple-600'
+                    isHomePage ? (isScrolled ? 'bg-purple-500' : 'bg-white') : 'bg-purple-500'
                   }`}
                 />
                 <motion.span
                   animate={isOpen ? { rotate: -45, y: -8, width: '100%' } : { rotate: 0, y: 0, width: '100%' }}
                   transition={{ duration: 0.3, ease: 'easeInOut' }}
                   className={`absolute bottom-0 left-0 block h-0.5 rounded-full transition-all ${
-                    isHomePage ? (isScrolled ? 'bg-purple-600' : 'bg-white') : 'bg-purple-600'
+                    isHomePage ? (isScrolled ? 'bg-purple-500' : 'bg-white') : 'bg-purple-500'
                   }`}
                 />
               </div>
@@ -179,15 +179,15 @@ export default function Header() {
                           onClick={() => setIsOpen(false)}
                           className={`group relative block px-6 py-4 rounded-xl font-semibold text-lg transition-all duration-300 ${
                             isActive
-                              ? 'bg-gradient-to-r from-purple-600 to-pink-600 text-white shadow-lg'
-                              : 'text-gray-700 hover:bg-gradient-to-r hover:from-purple-50 hover:to-pink-50 hover:text-purple-600'
+                              ? 'bg-gradient-to-r from-purple-500 to-pink-500 text-white shadow-lg'
+                              : 'text-gray-600 hover:bg-gradient-to-r hover:from-purple-50 hover:to-pink-50 hover:text-purple-500'
                           }`}
                         >
                           <span className="relative z-10">{link.label}</span>
                           {isActive && (
                             <motion.div
                               layoutId="activeNav"
-                              className="absolute inset-0 bg-gradient-to-r from-purple-600 to-pink-600 rounded-xl"
+                              className="absolute inset-0 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl"
                               transition={{ type: 'spring', bounce: 0.2, duration: 0.6 }}
                             />
                           )}
@@ -199,7 +199,7 @@ export default function Header() {
                 
                 {/* Language Switcher - Mobile Only */}
                 <div className="mt-6 pt-6 border-t border-gray-200 md:hidden">
-                  <LanguageSwitcher isMobile={true} />
+                  <LanguageSwitcher isMobile={true} onLanguageChange={() => setIsOpen(false)} />
                 </div>
               </nav>
 

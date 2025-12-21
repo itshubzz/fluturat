@@ -102,10 +102,6 @@ export default function GalleryGrid({ images, preview = false }: GalleryGridProp
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               onError={() => handleImageError(image.number)}
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-            <div className="absolute bottom-0 left-0 right-0 p-4 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
-              <p className="text-sm font-medium">{t.common.photo} {image.number}</p>
-            </div>
           </motion.div>
         ))}
       </div>
@@ -120,7 +116,7 @@ export default function GalleryGrid({ images, preview = false }: GalleryGridProp
         >
           <Link
             href="/gallery"
-            className="inline-block px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-semibold rounded-full hover:from-purple-700 hover:to-pink-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+            className="inline-block px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-semibold rounded-full hover:from-purple-600 hover:to-pink-600 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
           >
             {t.common.viewAll}
           </Link>
@@ -189,10 +185,6 @@ export default function GalleryGrid({ images, preview = false }: GalleryGridProp
               />
             </motion.div>
 
-            {/* Image Counter */}
-            <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 text-white text-sm bg-black/50 px-4 py-2 rounded-full">
-              {selectedImage + 1} / {loadedImages.length}
-            </div>
           </motion.div>
         )}
       </AnimatePresence>

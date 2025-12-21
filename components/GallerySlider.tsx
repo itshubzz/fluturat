@@ -103,7 +103,7 @@ export default function GallerySlider({ images }: GallerySliderProps) {
             <>
               <button
                 onClick={prevSlide}
-                className="absolute left-4 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white text-purple-600 p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110"
+                className="absolute left-4 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white text-purple-500 p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110"
                 aria-label={t.common.previous}
               >
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -112,7 +112,7 @@ export default function GallerySlider({ images }: GallerySliderProps) {
               </button>
               <button
                 onClick={nextSlide}
-                className="absolute right-4 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white text-purple-600 p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110"
+                className="absolute right-4 top-1/2 -translate-y-1/2 z-10 bg-white/90 hover:bg-white text-purple-500 p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110"
                 aria-label={t.common.next}
               >
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -122,10 +122,6 @@ export default function GallerySlider({ images }: GallerySliderProps) {
             </>
           )}
 
-          {/* Image Counter */}
-          <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 bg-black/70 text-white px-4 py-2 rounded-full text-sm">
-            {currentIndex + 1} / {loadedImages.length}
-          </div>
         </div>
 
         {/* Thumbnail Strip */}
@@ -137,7 +133,7 @@ export default function GallerySlider({ images }: GallerySliderProps) {
                 onClick={() => goToSlide(index)}
                 className={`flex-shrink-0 relative w-24 h-24 rounded-lg overflow-hidden border-2 transition-all duration-300 ${
                   index === currentIndex
-                    ? 'border-purple-600 ring-2 ring-purple-300 scale-110'
+                    ? 'border-purple-500 ring-2 ring-purple-200 scale-110'
                     : 'border-transparent hover:border-purple-300 opacity-70 hover:opacity-100'
                 }`}
               >
@@ -157,7 +153,7 @@ export default function GallerySlider({ images }: GallerySliderProps) {
         <div className="mt-8 text-center">
           <button
             onClick={() => setIsModalOpen(true)}
-            className="px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-semibold rounded-full hover:from-purple-700 hover:to-pink-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+            className="px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-semibold rounded-full hover:from-purple-600 hover:to-pink-600 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
           >
             {t.gallery.viewAllPhotos}
           </button>
@@ -205,11 +201,6 @@ export default function GallerySlider({ images }: GallerySliderProps) {
                       className="object-cover rounded-lg"
                       sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
                     />
-                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-all duration-300 rounded-lg flex items-center justify-center">
-                      <span className="opacity-0 group-hover:opacity-100 text-white font-medium transition-opacity">
-                        {t.common.photo} {image.number}
-                      </span>
-                    </div>
                   </motion.div>
                 ))}
               </div>

@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #1a1a1a;
-  --purple-500: #a855f7;
-  --purple-600: #9333ea;
-  --purple-700: #7e22ce;
-  --pink-500: #ec4899;
-  --pink-600: #db2777;
-  --blue-500: #3b82f6;
-  --blue-600: #2563eb;
+  --background: #fefefe;
+  --foreground: #2d2d2d;
+  --purple-500: #c084fc;
+  --purple-600: #a855f7;
+  --purple-700: #9333ea;
+  --pink-500: #f472b6;
+  --pink-600: #ec4899;
+  --blue-500: #60a5fa;
+  --blue-600: #3b82f6;
 }
 
 @theme inline {
@@ -41,12 +41,12 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #9333ea, #ec4899);
+  background: linear-gradient(180deg, #a855f7, #f472b6);
   border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #7e22ce, #db2777);
+  background: linear-gradient(180deg, #9333ea, #ec4899);
 }
 
 /* Hide scrollbar but keep functionality */
@@ -61,13 +61,13 @@ html {
 
 /* Selection */
 ::selection {
-  background-color: rgba(147, 51, 234, 0.3);
+  background-color: rgba(168, 85, 247, 0.3);
   color: inherit;
 }
 
 /* Focus styles */
 *:focus-visible {
-  outline: 2px solid #9333ea;
+  outline: 2px solid #a855f7;
   outline-offset: 2px;
 }
 
@@ -135,7 +135,7 @@ html {
 
 /* Gradient text */
 .gradient-text {
-  background: linear-gradient(135deg, #9333ea 0%, #ec4899 100%);
+  background: linear-gradient(135deg, #a855f7 0%, #f472b6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -143,11 +143,11 @@ html {
 
 /* Glow effects */
 .glow-purple {
-  box-shadow: 0 0 20px rgba(147, 51, 234, 0.3);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
 }
 
 .glow-pink {
-  box-shadow: 0 0 20px rgba(236, 72, 153, 0.3);
+  box-shadow: 0 0 20px rgba(244, 114, 182, 0.3);
 }
 
 /* Loading skeleton */

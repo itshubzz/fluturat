@@ -4,7 +4,13 @@ import { useState, useRef, useEffect } from 'react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { motion, AnimatePresence } from 'framer-motion';
 
-export default function LanguageSwitcher({ isMobile = false }: { isMobile?: boolean }) {
+export default function LanguageSwitcher({ 
+  isMobile = false,
+  onLanguageChange
+}: { 
+  isMobile?: boolean;
+  onLanguageChange?: () => void;
+}) {
   const { language, setLanguage } = useLanguage();
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
@@ -38,6 +44,10 @@ export default function LanguageSwitcher({ isMobile = false }: { isMobile?: bool
   const handleLanguageChange = (lang: 'sq' | 'mk' | 'en') => {
     setLanguage(lang);
     setIsOpen(false);
+    // Close the mobile menu if language is changed from mobile menu
+    if (isMobile && onLanguageChange) {
+      onLanguageChange();
+    }
   };
 
   const currentLanguage = languages.find(lang => lang.code === language);
@@ -100,7 +110,7 @@ export default function LanguageSwitcher({ isMobile = false }: { isMobile?: bool
         aria-label="Change language"
         aria-expanded={isOpen}
       >
-        <span className="text-sm font-semibold text-gray-700 group-hover:text-purple-600 transition-colors">
+        <span className="text-sm font-semibold text-gray-600 group-hover:text-purple-500 transition-colors">
           {language.toUpperCase()}
         </span>
         <svg

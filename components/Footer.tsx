@@ -8,7 +8,7 @@ export default function Footer() {
   const { t } = useLanguage();
   
   return (
-    <footer className="bg-gradient-to-br from-purple-900 via-purple-800 to-pink-800 text-white">
+    <footer className="bg-gradient-to-br from-purple-600 via-purple-500 to-pink-500 text-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
           {/* Logo */}
@@ -54,8 +54,8 @@ export default function Footer() {
           <div className="text-center md:text-right text-sm space-y-2">
             <p className="font-semibold">{t.footer.festivalName}</p>
             <p className="font-bold text-lg">Fluturat</p>
-            <p className="text-purple-200">{t.footer.location}</p>
-            <p className="text-purple-200 text-xs mt-4">
+            <p className="text-purple-100">{t.footer.location}</p>
+            <p className="text-purple-100 text-xs mt-4">
               © {new Date().getFullYear()} Festivali Fluturat. {t.footer.rights}
             </p>
           </div>

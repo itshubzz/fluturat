@@ -36,7 +36,7 @@ export default function AboutContent() {
       title: t.about.venue,
       content: t.about.venueContent,
       icon: BuildingIcon,
-      gradient: 'from-gray-600 to-gray-800',
+      gradient: 'from-gray-400 to-gray-600',
     },
     {
       title: t.about.director,
@@ -67,7 +67,7 @@ export default function AboutContent() {
   return (
     <>
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-br from-purple-600 via-pink-600 to-blue-600 text-white">
+      <section className="py-20 bg-gradient-to-br from-purple-500 via-pink-500 to-blue-500 text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -105,10 +105,10 @@ export default function AboutContent() {
                       </div>
                     </div>
                     <div className="flex-1">
-                      <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                      <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
                         {section.title}
                       </h2>
-                      <p className="text-lg text-gray-700 leading-relaxed">{section.content}</p>
+                      <p className="text-lg text-gray-600 leading-relaxed">{section.content}</p>
                     </div>
                   </div>
                 </motion.div>
@@ -128,10 +128,10 @@ export default function AboutContent() {
             transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto text-center"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
               {t.about.importance}
             </h2>
-            <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
+            <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
               {t.about.importanceContent}
             </p>
           </motion.div>

@@ -23,9 +23,9 @@ export default function Hero() {
       </video>
 
       {/* Enhanced Gradient Overlay for Better Contrast */}
-      <div className="absolute inset-0 bg-gradient-to-br from-purple-900/80 via-purple-800/75 to-pink-800/80"></div>
-      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
-      <div className="absolute inset-0 bg-black/30"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-purple-600/60 via-purple-500/55 to-pink-500/60"></div>
+      <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-transparent"></div>
+      <div className="absolute inset-0 bg-black/15"></div>
 
       {/* Content with Background Blur for Better Readability */}
       <div className="relative z-10 h-full flex items-center justify-center">
